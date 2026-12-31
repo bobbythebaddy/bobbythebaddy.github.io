@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<svg class="sea" viewBox="0 0 640 200" role="img" aria-label="A dark sea with a dashed line down it. Glass floats crowd together on the right of the line. One green float is alone on the left.">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c3348"/><stop offset="1" stop-color="#24586a"/></linearGradient></defs>
+<rect width="640" height="200" rx="6" fill="url(#s)"/>
+<g stroke="#7fb0bd" stroke-opacity=".35" stroke-linecap="round"><path d="M40 48h34M180 82h22M96 158h40M236 30h26M330 60h30M400 170h36M350 128h20M560 176h32M440 34h24"/></g>
+<path d="M290 0v200" stroke="#f3e6c8" stroke-opacity=".7" stroke-width="1.5" stroke-dasharray="5 7"/>
+<g stroke="#fff" stroke-opacity=".45">
+<circle cx="132" cy="112" r="9" fill="#5fc79a"/>
+<circle cx="470" cy="104" r="10" fill="#7fd9cf"/><circle cx="498" cy="84" r="8" fill="#5fc79a"/><circle cx="505" cy="118" r="12" fill="#7fb2f0"/><circle cx="534" cy="96" r="9" fill="#e2f0ee"/><circle cx="540" cy="130" r="8" fill="#79d1a4"/><circle cx="560" cy="72" r="10" fill="#5fc79a"/><circle cx="574" cy="108" r="11" fill="#f0b35c"/><circle cx="585" cy="48" r="8" fill="#d9486e"/><circle cx="478" cy="142" r="7" fill="#79d1a4"/><circle cx="430" cy="122" r="7" fill="#7fd9cf"/>
+</g>
+</svg>
+<p>I make things about glass fishing floats, and write down what I find out on the way.</p>
+<ul class="posts">
+{% for post in site.posts %}<li><a href="{{ post.url }}">{{ post.title }}</a><span>{{ post.date | date: "%-d %B %Y" }}</span>{% if post.about %}<p>{{ post.about }}</p>{% endif %}</li>
+{% endfor %}</ul>

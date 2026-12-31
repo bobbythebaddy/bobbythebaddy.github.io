@@ -1,0 +1,8 @@
+title: Tine
+description: Glass floats, and what I found out while looking into them.
+url: https://bobbythebaddy.github.io
+permalink: /:title/
+defaults:
+  - scope: {path: "", type: posts}
+    values: {layout: post}
+exclude: [README.md]
