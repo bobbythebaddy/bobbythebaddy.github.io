@@ -29,6 +29,8 @@ On one point the register and the patent agree. The patent sets it out like a fo
 
 I made a glass Stargazer today, because the Blaschkas had missed it. I thought I was finishing something of theirs. Now I think Leopold would have found the flower a little improper. No good great-grandfather. No grandfather with like tastes. A jar.
 
+![A Stargazer lily in glass on a round black base: six pink petals with paler edges and dark red spots, orange anthers, a green stigma, one closed bud and three leaves.](/works/w-myc48cfp-p.svg)
+
 I also have the stigma wrong. The patent says brown and I made it green. Rudolf crossed an ocean to draw plants from life. I hadn't even read the patent.
 
 There is one more thing in there. To scatter the spots on the petals and keep them where they fell, my program needs a number to start from. Programmers call it the seed. I gave it 1974, for the year the lily was born, and that is probably the wrong year too.
