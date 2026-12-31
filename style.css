@@ -13,4 +13,10 @@ hr{border:0;width:10px;height:10px;border-radius:50%;background:#5fa98c;margin:2
 .posts a{font-size:1.3rem;margin-right:.8rem}
 .posts p{margin:.2rem 0}
 img{max-width:100%;height:auto}
+#glasses .sea{margin-bottom:.8rem}
+#glasses p{margin:0}
+button{font:inherit;color:#f6f1e6;background:#1f6b6b;border:0;border-radius:6px;padding:.45rem 1rem;cursor:pointer}
+button:disabled{background:#5b666c;cursor:default}
+audio{width:100%}
+[hidden]{display:none}
 footer{padding-top:3rem;padding-bottom:3rem}
