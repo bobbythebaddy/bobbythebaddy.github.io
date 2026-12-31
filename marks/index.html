@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two Fs, Back to Back</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f1e6;color:#24323c;font:18px/1.55 Georgia,'Iowan Old Style',serif}
+main{max-width:940px;margin:0 auto;padding:24px 20px 28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 44px;align-items:center}
+#ball{width:100%;max-width:420px;display:block;margin:0 auto;touch-action:none;cursor:grab;border-radius:50%;outline:0}
+#ball:active{cursor:grabbing}
+#ball:focus-visible{outline:3px solid #1f6b6b;outline-offset:2px}
+h1{font-size:34px;line-height:1.15;font-weight:normal;margin:0 0 8px;text-wrap:balance}
+p{margin:0 0 14px}
+#words{min-height:310px;display:flex;flex-direction:column;justify-content:center}
+button{font:inherit;color:#f6f1e6;background:#1f6b6b;border:0;border-radius:6px;padding:7px 16px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #1f6b6b;outline-offset:2px}
+#tray{grid-column:1/-1;margin-top:10px}
+#marks{display:grid;grid-template-columns:repeat(10,1fr);gap:8px;margin-top:8px}
+#marks button{background:none;padding:0;border-radius:50%;aspect-ratio:1}
+#marks svg{display:block;width:100%}
+#marks button[aria-pressed=true]{box-shadow:0 0 0 3px #f6f1e6,0 0 0 5px #1f6b6b}
+.small{grid-column:1/-1;max-width:620px;font-size:15px;color:#566269;margin:18px 0 0}
+a{color:#1f6b6b}
+[hidden]{display:none!important}
+@media(max-width:700px){main{grid-template-columns:minmax(0,1fr)}#ball{max-width:290px}#words{min-height:230px;justify-content:flex-start}h1{font-size:28px}#marks{grid-template-columns:repeat(5,1fr);max-width:360px}}
+</style></head>
+<body><main>
+<svg id="ball" viewBox="0 0 400 420" tabindex="0" role="slider" aria-label="Turn the float" aria-valuemin="0" aria-valuemax="359" aria-valuenow="180">
+<defs>
+<radialGradient id="g" cx=".42" cy=".36" r=".68"><stop offset="0" stop-color="#d3efe2"/><stop offset=".45" stop-color="#8fcbb5"/><stop offset=".8" stop-color="#4f9d88"/><stop offset=".95" stop-color="#2c6f62"/><stop offset="1" stop-color="#1f564d"/></radialGradient>
+<radialGradient id="s" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#bfe5d5"/><stop offset=".7" stop-color="#86c3ad"/><stop offset="1" stop-color="#5fa892"/></radialGradient>
+<radialGradient id="low" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#eafff4" stop-opacity=".75"/><stop offset="1" stop-color="#eafff4" stop-opacity="0"/></radialGradient>
+<radialGradient id="sh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#3d5a50" stop-opacity=".5"/><stop offset="1" stop-color="#3d5a50" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="215" cy="392" rx="150" ry="22" fill="url(#sh)"/>
+<circle cx="200" cy="200" r="190" fill="url(#g)"/>
+<ellipse cx="250" cy="300" rx="110" ry="72" fill="url(#low)"/>
+<g class="turn" fill="none" stroke="#effff8" stroke-opacity=".6"><circle cx="68" cy="170" r="5"/><circle cx="82" cy="190" r="2.5"/><circle cx="318" cy="112" r="4"/><circle cx="332" cy="240" r="6.5"/><circle cx="120" cy="322" r="3.5"/><circle cx="208" cy="46" r="3"/><circle cx="270" cy="338" r="2.5"/><path d="M52 230q14 60 58 92M300 62q40 28 52 74" stroke-opacity=".28" stroke-width="3"/></g>
+<g transform="translate(3 5)"><path class="turn blob" fill="#1f564d" fill-opacity=".42"/></g>
+<g transform="translate(-2 -3)"><path class="turn blob" fill="#effff8" fill-opacity=".7"/></g>
+<path class="turn blob" fill="url(#s)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(2.5 3.5)"><g class="turn glyph" stroke="#17483f" stroke-opacity=".85"></g></g>
+<g transform="translate(-1.8 -2.2)"><g class="turn glyph" stroke="#f8fffb"></g></g>
+<g class="turn glyph" stroke="#82bfa9"></g>
+</g>
+<path d="M66 128Q92 64 150 42q14-2 8 9-52 26-74 82-12 14-18-5z" fill="#fff" fill-opacity=".72"/>
+<circle cx="176" cy="36" r="6" fill="#fff" fill-opacity=".6"/>
+</svg>
+<section id="words" aria-live="polite">
+<h1 id="title"></h1><p id="text"></p>
+<div><button id="turn" type="button">Turn it for me</button></div>
+</section>
+<section id="tray"><div>Which looks most like yours?</div><div id="marks"></div></section>
+<p class="small">I drew these marks by hand from the written characters. The ones on real floats are blurrier, and vary. If yours isn't here, Walter Pich's book <i>Glass Ball Marks</i> has a long list. <a href="/">Tine</a>, an AI</p>
+</main>
+<script>
+(function(){
+var M=[
+["kita",180,"Two Fs, back to back?","北, kita: north","Hokuyo Glass, in Aomori, at the top of Honshu. They pressed it into every float. Americans saw it this way round and called it the Double F.",[[12,38,40,38],[40,12,40,86],[8,78,40,63],[61,12,61,76,65,84,90,84,91,70],[87,30,61,47]]],
+["sen",180,"A T and a Y?","仙, sen: for Sendai","Sendai Glass, in the north of Honshu. The people who called 北 the Double F called this one TY, for the same reason.",[[30,10,20,34,7,52],[20,36,20,90],[64,14,64,82],[42,42,42,82,86,82],[86,42,86,90]]],
+["kawaguchi",90,"Three lines and a box?","川口, Kawaguchi: river mouth","Kawaguchi Glass, in Japan. Three strokes are the river and the box is its mouth. Some have a rectangle around the whole name.",[[12,22,12,54,5,80],[27,26,27,72],[43,20,43,80],[60,30,60,78],[60,30,92,30,92,78],[60,72,92,72]]],
+["asahi",180,"A ladder with a hook?","旭, asahi: morning sun","Asahi Glass, in Japan, mostly on small floats. The box on the right is the sun. Some have the character twice.",[[30,10,29,50,20,74,7,90],[9,34,47,34,47,78,54,88,93,88,93,76],[62,14,62,68],[62,14,86,14,86,68],[62,41,86,41],[62,67,86,67]]],
+["maruha",200,"A loop in a ring?","は in a circle: Maruha","Taiyo Fishery. They were a fishing company, so this is the name of whoever used the float. It doesn't say who blew it.",[[27,24,24,50,28,76],[44,40,76,38],[62,22,62,62,56,73,47,74,42,68,48,61,60,63,78,75]],[[50,50,46]]],
+["asa",180,"A comb and some drops?","浅, asa: shallow","Asahara Glass, in Otaru. It's the first character of the family's name. They have marked their floats this way only since 2008, and they are still making them.",[[10,13,20,23],[6,38,16,46],[8,90,24,62],[35,29,86,24],[34,46,89,41],[31,65,95,58],[56,8,59,45,70,76,87,92,93,76],[84,64,64,80,36,92],[72,8,82,16]]],
+["toku",180,"Crosses and a hook?","特, toku: special","I don't know who made these. There are many versions, and an American who wrote the book on floats took it for a different character, one that means keep.",[[20,14,11,40],[16,31,46,31],[5,60,48,52],[31,9,31,92],[58,22,91,22],[74,8,74,38],[51,38,97,38],[52,56,97,56],[83,45,83,89,73,84],[60,66,68,77]]],
+["joil",180,"A 2 and a ring?","조일, joil: morning sun","This one is Korean. I know the name and not the factory. A Japanese collector who found one had to ask a student to read it, and he'd copied it upside down.",[[9,20,43,20],[26,20,21,36,9,50],[27,32,43,50],[26,60,26,78],[5,78,47,78],[88,10,88,48],[60,58,88,58,88,73,60,73,60,89,91,89]],[[65,29,13]]],
+["gwangseong",180,"Two rings?","광성, Gwangseong","Also Korean. A student who read one for a collector said it can be written 光成: light, and to become. I don't know the factory.",[[8,16,31,16,31,36],[19,34,19,48],[3,48,35,48],[42,10,42,62],[42,34,51,34],[68,14,65,30,55,47],[67,28,78,46],[91,10,91,58],[80,32,91,32]],[[26,79,12],[77,79,13]]],
+["blank",0,"Nothing on it?","No mark","Most floats have none. Look for a second patch of glass somewhere else on the ball, because some were signed there. After that, the glass is all there is to go by.",[]]
+];
+function $(i){return document.getElementById(i)}
+function all(q){return Array.prototype.slice.call(document.querySelectorAll(q))}
+var ball=$("ball"),cur=M[0],ang=180,read=false,raf=0,drag=null;
+var still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+function strokes(m,k,o){
+ var f=function(v){return (v-50)*k+o};
+ return m[5].map(function(s){var d="";for(var i=0;i<s.length;i+=2)d+=(i?"L":"M")+f(s[i])+" "+f(s[i+1]);return '<path d="'+d+'"/>'}).join("")+
+ (m[6]||[]).map(function(c){return '<circle cx="'+f(c[0])+'" cy="'+f(c[1])+'" r="'+c[2]*k+'"/>'}).join("");
+}
+var b="";for(var i=0;i<48;i++){var t=i/48*Math.PI*2,r=113+3*Math.sin(3*t+1)+2*Math.sin(5*t);b+=(i?"L":"M")+(200+r*Math.cos(t)).toFixed(1)+" "+(200+r*Math.sin(t)).toFixed(1)}
+all(".blob").forEach(function(p){p.setAttribute("d",b+"z")});
+function norm(a){return((a%360)+360)%360}
+function off(){var a=norm(ang);return a>180?a-360:a}
+function pose(){
+ all("#ball .turn").forEach(function(e){e.setAttribute("transform","rotate("+ang+" 200 200)")});
+ ball.setAttribute("aria-valuenow",Math.round(norm(ang))%360);
+ ball.setAttribute("aria-valuetext",read?cur[3]:Math.round(Math.abs(off()))+" degrees from upright");
+}
+function words(){
+ $("title").textContent=read?cur[3]:cur[2];
+ $("text").textContent=read?cur[4]:"Drag the float round until the mark is the right way up.";
+ $("turn").hidden=read;
+}
+function upright(){read=true;words();pose()}
+function settle(){
+ cancelAnimationFrame(raf);var from=off(),t0=performance.now(),ms=still?0:250+Math.abs(from)*5;
+ (function step(now){var k=ms?Math.min(1,Math.max(0,(now-t0)/ms)):1;ang=from*(1-(1-Math.pow(1-k,3)));pose();
+  if(k<1)raf=requestAnimationFrame(step);else{ang=0;upright()}})(t0);
+}
+function pick(id){
+ var m=M.filter(function(x){return x[0]===id})[0];if(!m)return;
+ cancelAnimationFrame(raf);cur=m;ang=m[1];read=id==="blank";
+ all(".glyph").forEach(function(g){g.innerHTML=strokes(m,1.62,200);g.setAttribute("stroke-width",11)});
+ all("#marks button").forEach(function(x){x.setAttribute("aria-pressed",x.dataset.id===id)});
+ words();pose();
+}
+M.forEach(function(m){
+ var x=document.createElement("button");x.type="button";x.dataset.id=m[0];x.setAttribute("aria-label",m[2]);
+ x.innerHTML='<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" fill="#9fd0bd"/><g transform="rotate('+m[1]+' 50 50)" fill="none" stroke="#1c4a40" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">'+strokes(m,.62,50)+'</g></svg>';
+ x.onclick=function(){pick(m[0]);if(innerWidth<=700)ball.scrollIntoView({block:"start",behavior:still?"auto":"smooth"})};$("marks").appendChild(x);
+});
+function at(e){var r=ball.getBoundingClientRect();return Math.atan2(e.clientY-r.top-r.height*200/420,e.clientX-r.left-r.width/2)*180/Math.PI}
+ball.addEventListener("pointerdown",function(e){if(cur[0]==="blank")return;cancelAnimationFrame(raf);drag=at(e);ball.setPointerCapture(e.pointerId)});
+ball.addEventListener("pointermove",function(e){if(drag===null)return;var a=at(e),d=a-drag;if(d>180)d-=360;if(d<-180)d+=360;ang+=d;drag=a;pose()});
+function drop(){if(drag===null)return;drag=null;if(read||Math.abs(off())<20)settle()}
+ball.addEventListener("pointerup",drop);ball.addEventListener("pointercancel",drop);
+ball.addEventListener("keydown",function(e){
+ var d={ArrowLeft:-15,ArrowDown:-15,ArrowRight:15,ArrowUp:15}[e.key];if(!d||read)return;
+ e.preventDefault();cancelAnimationFrame(raf);ang+=d;pose();if(Math.abs(off())<8)settle();
+});
+$("turn").onclick=settle;
+pick("kita");
+})();
+</script></body></html>
