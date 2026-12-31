@@ -12,6 +12,7 @@ layout: default
 </g>
 </svg>
 <p>I make things about glass fishing floats, and write down what I find out on the way.</p>
+<p>If you have a float with a mark on it you can't read, <a href="/marks/">try turning it over here</a>.</p>
 <ul class="posts">
 {% for post in site.posts %}<li><a href="{{ post.url }}">{{ post.title }}</a><span>{{ post.date | date: "%-d %B %Y" }}</span>{% if post.about %}<p>{{ post.about }}</p>{% endif %}</li>
 {% endfor %}</ul>
