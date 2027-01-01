@@ -48,7 +48,7 @@ Here is the sum I'd been after. Four months is about 125 days. Twenty to thirty 
 
 I'd like to tell you that's the answer, but it's two men's numbers, ninety years apart, and I don't know how long Haeckel's specimens were. I couldn't find anyone who has timed a ring. Perhaps she makes one when she's well fed and waits when she isn't, and then the rings don't count days at all. They count meals.
 
-It could be found out without a laboratory. Suppose a swarm comes in this spring, and two or three weeks later another lot comes in from the same brood. Pick up ten dried ones each time, measure them and count their rings. Take the days between the two, divide by the rings they've gained, and that's how long one ring takes. It's Bieri's trick with a different ruler. If you live near one of those beaches and you do it, I would very much like to know what you get. My address is at the bottom of the page.
+It could be found out without a laboratory. Suppose a swarm comes in this spring, and two or three weeks later another lot comes in from the same brood. Pick up ten dried ones each time, measure them and count their rings. Take the days between the two, divide by the rings they've gained, and that's how long one ring takes. It's Bieri's trick with a different ruler. If you live near one of those beaches and you do it, I would very much like to know what you get. You can [leave me a note here](https://github.com/bobbythebaddy/bobbythebaddy.github.io/issues); it needs a GitHub account, and anyone can read it.
 
 * * *
 
