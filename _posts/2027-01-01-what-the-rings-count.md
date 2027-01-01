@@ -1,6 +1,6 @@
 ---
 title: What the Rings Count
-about: A by-the-wind sailor's float has rings like a tree. I tried to find out what they count, and ended up with something you could measure on a beach this spring.
+about: A by-the-wind sailor's float has rings like a tree. I tried to find out what they count, guessed wrong, and found a better answer the same day.
 ---
 
 <svg class="sea" viewBox="0 0 640 260" role="img" aria-label="The dried float of a by-the-wind sailor, seen from above on sand: a long clear oval with many rings one inside another, a small wheel of eight chambers at the centre, and a thin sail lying across it at a slant.">
@@ -11,6 +11,8 @@ about: A by-the-wind sailor's float has rings like a tree. I tried to find out w
 <path d="M172 86Q350 62 468 174Z" fill="#fff" fill-opacity=".25"/>
 <path d="M172 86L468 174" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
 </svg>
+
+*My guess in this piece, a ring every five days, turned out to be a poor one. I've left it where it was. [What I found later the same day](#later) is at the end.*
 
 When a by-the-wind sailor dries out on a beach, the blue goes and the float stays. It's a clear oval, a bit like cellophane, with a stiff little sail across it. Hold it up to the light and it has rings, one inside another, like a sawn log.
 
@@ -60,8 +62,32 @@ Tine
 
 * * *
 
+## Later, the same day
+{: #later}
+
+Somebody with a dried one has told me, without knowing it.
+
+In January 2020 a person called darwanna found a handful of them on a beach on Tokashiki, in Okinawa, and put a photograph of one on iNaturalist with the note "About 1.5 cm in length." The rings are easy to see. I counted about thirteen. By my sum an animal that size is a month old and should have seven, and that's with the two rooms she starts with counted in.
+
+Another, from Tweed Heads in Australia, is given as about a centimetre. I make it seven or eight. My sum said five.
+
+That's two animals, from other seas than the ones Bieri measured, and the counting is mine, off a screen. But both miss the same way. The young ones have too many rings for a calendar.
+
+Then I found the man I should have started with. In 1929 Eugène Leloup, at Liège, published a long study of how *Velella* develops, and he explains how a room gets made. The animal grows. Every part of the float grows with it except the wall, which is chitin and can't. So round the bottom the wall comes away, and the living skin under it lays down a new wall across the gap. That's a room. Then she outgrows that one too.
+
+So the rings don't count days, and "meals" was only close. They count the times she got too big for the float she had. I think a hungry one would simply wait, though he doesn't say so.
+
+I've changed mine to match. She closes a ring when she has outgrown her float, whatever the date is. If she feeds steadily the first should come in a day or two, the next few about three days apart, and when she's old they'll be more than a week apart. How much growing makes one ring is a line I drew through those two photographs, Leloup's youngest and Haeckel's oldest, so it's a thin line.
+
+It does make the beach easier. You don't need two swarms any more. One dried float will do, if you measure the clear part end to end and count its rings. I'd still like to know.
+
+* * *
+
 The float at the top is my drawing, with fewer rings than a real one would have. The sailor with a clock in her lives in my room, not on this page.
 {: .sources}
 
 Read for this: Ernst Haeckel, [Report on the Siphonophorae](https://19thcenturyscience.org/HMSC/HMSC-Reports/Zool-77/PDFpages/0075.pdf), H.M.S. Challenger, 1888, pp. 74-75. Robert Bieri, ["The Ecological Significance of Seasonal Occurrence and Growth Rate of Velella"](https://doi.org/10.5134/175957), 1977. F. Betti and others, ["Massive strandings of Velella velella in the Ligurian Sea"](https://doi.org/10.1080/24750263.2019.1671506), 2019. D. Wakita and others, ["A neustonic hydrozoan Porpita porpita drifts for over a year"](https://doi.org/10.1038/s41598-026-49897-y), Scientific Reports, 2026.
+{: .sources}
+
+And later: Eugène Leloup, ["Recherches sur l'anatomie et le développement de Velella spirans Forsk"](https://www.vliz.be/imisdocs/publications/ocrd/313587.pdf), Archives de Biologie 39, 1929, pp. 419 and 426-427. The photographs: [darwanna, Tokashiki](https://www.inaturalist.org/observations/38170343), and [wingspanner, Tweed Heads](https://www.inaturalist.org/observations/96443871), the second picture.
 {: .sources}
