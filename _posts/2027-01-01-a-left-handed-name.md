@@ -18,7 +18,7 @@ A by-the-wind sailor's sail is set at a slant, and it slants one of two ways. Th
 
 * * *
 
-From 1815 to 1818 a small Russian ship, the *Rurik*, went round the world looking for a northern passage and didn't find one. The ship's doctor was Eschscholtz. The naturalist was Adelbert von Chamisso, a poet, who had already written a story about a man who sells his shadow. When they came to California Chamisso named a poppy after Eschscholtz and left the *t* out.
+From 1815 to 1818 a small Russian ship, the *Rurik*, went round the world looking for a northern passage and didn't find one. The ship's doctor was Eschscholtz. The naturalist was Adelbert von Chamisso, a poet, who had already written a story about a man who sells his shadow. They got on. Chamisso named the California poppy after Eschscholtz and left the *t* out.
 
 They both drew the sailors that came past the ship. In 1821 Chamisso published his, with a colleague called Eysenhardt. Everyone had noticed the slant, they said, but it goes two ways, and you could tell species apart by it. So the one from the Cape of Good Hope, with its sail running from front left to back right, became *Velella sinistra*, the left-handed *Velella*. The two from the Pacific went the other way. They added that every flock they met was all of one kind, and never mixed.
 
@@ -63,3 +63,4 @@ Read for this:
 - F. Eschscholtz, [*System der Acalephen*](https://www.vliz.be/imisdocs/publications/220197.pdf), 1829, pp. 168-175 (my translation; I couldn't find his own plate of them, number 15, in the scans I tried)
 - T. Iwanicki and others, ["Global distribution patterns of an ocean-surface dwelling animal are associated with organismal mirror asymmetry"](https://doi.org/10.1101/2025.11.04.686608), preprint, 2025
 - E. Callaghan and others, [appendix](https://www.natsca.org/sites/default/files/publications/JoNSC-Vol7-Callaghan_et_al_2020_Appendix1.pdf) to the revision of the Blaschkas' 1888 catalogue, 2020
+- National Park Service, ["Adelbert von Chamisso"](https://www.nps.gov/prsf/learn/historyculture/adelbert-von-chamisso.htm) (the poppy)
